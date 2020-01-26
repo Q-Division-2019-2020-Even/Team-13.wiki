@@ -1,1 +1,3 @@
-Welcome to the Team-13 wiki!
+# Winding machine
+ A winder being used in the construction of a transformer, at a technical college workshop.
+A winding machine or winder is a machine for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc. onto a spool, bobbin, reel, etc.
