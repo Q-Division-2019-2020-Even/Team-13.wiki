@@ -1,4 +1,4 @@
-# Winding machine
+ Winding machine
  A winder being used in the construction of a transformer, at a technical college workshop.
 A winding machine or winder is a machine for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc. onto a spool, bobbin, reel, etc.
 In textiles
@@ -42,6 +42,6 @@ An optical sensor is placed above or under the web to be controlled. Standard se
 
 ## Actuated knife cut-off
 It consists of a knife blade which is used to cut the web when the maximum roll diameter is reached. The knife blade is actuated either by means of pneumatic or electrical actuators.
-
+![winding](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0eIv1-ZsZdZQ1ljaVNYbrRjZycp6H6OLi_b3N9fA7tLxgg3Rs&s)#
 ## Manual or automatic roll change
 The rolls have to be changed when the maximum roll diameter is reached this can be achieved either manually or automatically. The unit consists of a regulating circuit, which detects the web speed and speed of the carriage. The regulator sets the web speed and speed of the carriage by comparing the web tension with an adjustable web tension set point. Modern automated winders are capable of reasonable high speed roll set change and core introduction, Tissue winders making toilet roll can change over at running speed, Paper and board winders need to stop the winding process to cut the sheet and glue the paper on to a new wind up core, Top line winders introduce the paper core through a maintenance pit down stairs, with web interruption time as low as 15 seconds, More traditional, winders actual web stopped set turn out change time can be as low as 45 seconds, these modern change efficiency upgrades, make it possible for mills to maintain production over one winder for each paper machine and still carry out maintenance with out risk to product quality.
