@@ -18,13 +18,15 @@ to design a automatic thin copper winding machine which is portable which is rel
 * Cost<4000
 * Work continous for 45 minutes
 * 1 meter of thread/minute
-
+to design a automatic thin copper winding machine which is portable which is reliable and less weighted
 the machine should be spaced in four to five feet area, at cost lesser than 40000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
 
 ## FUNCTIONS
 * Weave the thread
 * indicate that the process has been completed to the user.
 * INFORM ABOUT THE WEAVING PROCESS TO THE USER
+to design a automatic thin coppper winding machine which is portable which is reliable and less weighted...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuosly for 45 minutes and should be able to wind one metre thread per minute .....
+the machine must be able to weave the thread and indicate when the process has been completed to the user ....
 
 
 ## PROBLEM DEFINATION
