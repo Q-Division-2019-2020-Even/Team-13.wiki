@@ -30,4 +30,4 @@ the machine must be able to weave the thread and indicate when the process has b
 
 
 ## PROBLEM DEFINATION
-Design a automatic thread weaving machine which performs the work accurately,it should be portable,should not exceed the size of 4*5 feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.4000 and it should work for 45minutes continously without any intereptions and getting worn out .Machine should indicate the user after the thread weaving process is completed and also if the thread in the machine is becoming less.
+Design a semi-automatic thread weaving machine which performs the work accurately,it should be portable,should not exceed the size of 4*5 feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.4000 and it should work for 45minutes continously without any intereptions and getting worn out .Machine should indicate the user after the thread weaving process is completed and also if the thread in the machine is becoming less.
