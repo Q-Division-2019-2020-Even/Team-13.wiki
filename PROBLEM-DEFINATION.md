@@ -14,6 +14,7 @@ TEAM MEMBERS:
 |5|Should the machine be user friendly|Yes|Objective|
 |6|How much machine can cost|Try to make it within Rs.4000|Constraints|
 |7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
+|8|length of the thread needed to be wound per minute|1 mtr|constraint|
 
 ## OBJECTIVES
 
