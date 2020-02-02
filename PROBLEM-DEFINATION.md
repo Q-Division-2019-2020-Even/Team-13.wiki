@@ -17,28 +17,38 @@ TEAM MEMBERS:
 |7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
 
 ## OBJECTIVES
+
 |SL.NO|OBJECTIVES|
 |--|--|
-|1| Automatic THIN COPPER WINDING machine|
-|2|Portable|
-|3|less weighted|
+|1| Semiautomatic THIN COPPER WINDING machine|
+|2|user friendly|
+|3|portable|
+|4|light weighted|
 
-to design a automatic thin copper winding machine which is portable which is reliable and less weighted
+designing a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted
 
 ## CONSTRAINTS
-* FITS EASILY IN 4*5 FEET AREA
-* Cost<4000
-* Work continous for 45 minutes
-* 1 meter of thread/minute
-to design a automatic thin copper winding machine which is portable which is reliable and less weighted
-the machine should be spaced in four to five feet area, at cost lesser than 40000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
+
+|SL.NO|CONSTRAINTS|
+|--|--|
+|1|FITS EASILY IN 4*5 FEET AREA|
+|2|Cost<4000|
+|3|Work continous for 45 minutes|
+|4|1 meter of thread/minute|
+
+designing a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted.
+the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
 
 ## FUNCTIONS
-* Weave the thread
-* indicate that the process has been completed to the user.
-* INFORM ABOUT THE WEAVING PROCESS TO THE USER
+
+|SL.NO|FUNCTIONS|
+|--|--|
+|1|Wind the copper wire|
+|2|indicate that the process has been completed to the user.|
+|3|Hold the copper wire|
+
 to design a automatic thin coppper winding machine which is portable which is reliable and less weighted...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuosly for 45 minutes and should be able to wind one metre thread per minute .....
-the machine must be able to weave the thread and indicate when the process has been completed to the user ....
+the machine must be able to wind the copper wire and indicate when the process has been completed to the user ....
 
 
 ## PROBLEM DEFINATION
