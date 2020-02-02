@@ -36,8 +36,11 @@ Actuated knife cut-off
 It consists of a knife blade which is used to cut the web when the maximum roll diameter is reached. The knife blade is actuated either by means of pneumatic or electrical actuators.
 Manual or automatic roll change
 The rolls have to be changed when the maximum roll diameter is reached this can be achieved either manually or automatically. The unit consists of a regulating circuit, which detects the web speed and speed of the carriage. The regulator sets the web speed and speed of the carriage by comparing the web tension with an adjustable web tension set point. Modern automated winders are capable of reasonable high speed roll set change and core introduction, Tissue winders making toilet roll can change over at running speed, Paper and board winders need to stop the winding process to cut the sheet and glue the paper on to a new wind up core, Top line winders introduce the paper core through a maintenance pit down stairs, with web interruption time as low as 15 seconds, More traditional, winders actual web stopped set turn out change time can be as low as 45 seconds, these modern change efficiency upgrades, make it possible for mills to maintain production over one winder for each paper machine and still carry out maintenance with out risk to product quality.
-##Information collected by various sources:
+
+# Information collected by various sources:
+
 |Sl. no|Component or parts used|Mechanism or Working principle Identified|Links|
+|--|--|--|--|
 |1|
 |2|
 |3|
