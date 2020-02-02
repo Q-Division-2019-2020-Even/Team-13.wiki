@@ -7,9 +7,11 @@ TEAM MEMBERS:
 4)SWETHA
 
 ## OBJECTIVES
-* Automatic THIN COPPER WINDING machine
-* Portable
-* less weighted
+|SL.NO|OBJECTIVES|
+|--|--|
+|1| Automatic THIN COPPER WINDING machine|
+|2|Portable|
+|3|less weighted|
 
 to design a automatic thin copper winding machine which is portable which is reliable and less weighted
 
