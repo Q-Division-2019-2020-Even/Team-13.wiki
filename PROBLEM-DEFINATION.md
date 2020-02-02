@@ -6,6 +6,16 @@ TEAM MEMBERS:
 3)RAGHAVENDRA
 4)SWETHA
 
+|SL.NO|	Question|Answer|Objective/Functions/Constraints|
+|--|--|--|--|
+|1|Should the machine be automatic or manual?|semiautomatic|Objective|
+|2|Machine should be fixed or portable|Portable|Objective|
+|3|Weight of the machine|light weight|Objective|
+|4|What should be the size of machine|Dimensions: 4*5 sq.feet|Constraints|
+|5|Should the machine be user friendly|Yes|Objective|
+|6|How much machine can cost|Try to make it within Rs.4000|Constraints|
+|7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
+
 ## OBJECTIVES
 |SL.NO|OBJECTIVES|
 |--|--|
