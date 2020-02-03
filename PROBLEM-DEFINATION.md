@@ -25,7 +25,7 @@ TEAM MEMBERS:
 |3|portable|
 |4|light weighted|
 
-designing a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted
+design a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted
 
 ## CONSTRAINTS
 
@@ -36,7 +36,7 @@ designing a semiautomatic thin copper winding machine which is portable, reliabl
 |3|Work continous for 45 minutes|
 |4|1 meter of thread/minute|
 
-designing a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted.
+design a semiautomatic thin copper winding machine which is portable, reliable, user friendly and less weighted.
 the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
 
 ## FUNCTIONS
@@ -47,9 +47,9 @@ the machine should be spaced in four to five feet area, at cost lesser than 4000
 |2|indicate that the process has been completed to the user.|
 |3|Hold the copper wire|
 
-to design a automatic thin coppper winding machine which is portable which is reliable and less weighted...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuosly for 45 minutes and should be able to wind one metre thread per minute .....
+to design a automatic thin copper winding machine which is portable which is reliable and less weighted...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one meter thread per minute .....
 the machine must be able to wind the copper wire and indicate when the process has been completed to the user ....
 
 
-## PROBLEM DEFINATION
-Design a semi-automatic thread weaving machine which performs the work accurately,it should be portable,should not exceed the size of 4*5 feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.4000 and it should work for 45minutes continously without any intereptions and getting worn out .Machine should indicate the user after the thread weaving process is completed and also if the thread in the machine is becoming less.
+## PROBLEM DEFINITION
+Design a semi-automatic thread weaving machine which performs the work accurately,it should be portable,should not exceed the size of 4*5 feet ,should be able to make thread of at least 1 meter per minute,budget to build should not exceed Rs.4000 and it should work for 45 minutes continuously without any interceptions and getting worn out .Machine should indicate the user after the thread weaving process is completed and also if the thread in the machine is becoming less.
