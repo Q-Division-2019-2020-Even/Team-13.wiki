@@ -11,15 +11,23 @@ Winders have a center roll (a bobbin, belt-winding shell, etc.) on which the mat
 Types of winding machine
 Winding machines are classified based on the materials they are winding, some major types are:
 1. Coil winding machine
-2. Film winding machine
+
+![](https://i.ytimg.com/vi/FovKKOP4ps4/maxresdefault.jpg)
+ 2. Film winding machine
+
 3. Rope winding machine
+
 4. Paper winding machine
+
 5. spool winding machine
+
 On the basis of working the winders are classified as follows 
 1. Shaft or shaft-less winding machine
 2. Cantilevered turret winding machine
 3. Carriage style winding machine
+
 Available features
+
 Automatic splice initiation
 The benefits of automatic splicing add up to significantly increased productivity, greater quality control and reduced waste. It consists of a tail grabber and automatic diameter calculated splice initiation technique. The precision shear wheel and anvil mechanism guarantees a clean cut and no overlap. The splicing technique is divided into two major categories based on the type of joint, they are, Butt splicing where adhesives are used and Lap splicing:lap joint by means of applying heat and pressing it.
 Web break detection
