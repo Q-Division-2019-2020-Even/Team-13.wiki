@@ -2,7 +2,7 @@
 What is Winding machine:
 A winding machine is a machine for wrapping string,cord, thread, yarn, rope, copper wire, ribbon, tape, etc. onto a spool, bobbin, reel, etc.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTeRvuT8QkS2Gze0tIi7wTBW0B03b7I3LGBwQnAZbLIPCtdGc8J)
+![winding](https://i.ytimg.com/vi/DXk5pb_VRA0/maxresdefault.jpg)
 
 In textiles
 Winders are used heavily in textile manufacturing, especially in preparation for weaving where the yarn is wound onto a bobbin and then used in a shuttle.
