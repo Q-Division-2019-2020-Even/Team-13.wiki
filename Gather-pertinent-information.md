@@ -64,3 +64,25 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |6|youtube|
 |7|https://www.youtube.com/watch?v=FovKKOP4ps4|
 |8|https://www.ijraset.com/fileserve.php?FID=6581|
+
+[1] Bindu B, Hemasuganya K, Srilekha V, " Design of
+Automated Coil Winding Machine" International Journal
+for Research in Applied Science & Engineering
+Technology (IJRASET) Volume 4 Issue V, May 2016, page
+no. 230-236
+
+[2] Sundar Ganesh CCS, Minu S, Niveta R, Nivethitha
+AC,Padmini R, Gokul Krishna K, Joe Breslin J, "Automatic
+Coil Winding Machine" Page no 6 to 8
+
+[3] Nishad S.Joshi, Chetan B. Bulbule, Sagar D.Domale.
+Prof.Jayashree Deka, " Design of Automatic Transformer
+Winding Machine " International Journal for Research in
+Applied Science & Engineering Technology (IJRASET)
+Volume 3 Issue IV, April 2015, page no 942-947
+
+[4] R.Harisudhan, M.Ganesh Kumar, A.Udhaya Prakash, P.
+Sathya, "Stepper Motor Control using ARDUINO
+ATMEGA - 328 Micro-Controller" IJSRD - International
+Journal for Scientific Research & Development| Vol. 2,
+Issue 12, 2015 , page no 778 -780
