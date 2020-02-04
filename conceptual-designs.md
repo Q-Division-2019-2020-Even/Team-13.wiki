@@ -2,3 +2,4 @@
 Design a semi-automatic thread weaving machine which performs the work accurately which is cost effective ,safe,user friendly and it should be portable,should not exceed the size of 4*5 feet ,should be able to make thread of at least 1 meter per minute,budget to build should not exceed Rs.4000 and it should work for 45 minutes continuously without any interceptions and getting worn out .Machine should indicate the user after the thread weaving process is completed and also if the thread in the machine is becoming less.
 
 # functional tree
+
