@@ -5,6 +5,12 @@ Design a semi-automatic thread weaving machine which performs the work accuratel
 ![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/function%20tree.png)
 
 # morphological chart
+![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/morphological%20chart.png)
+
+## DESIGNS:
+### design 1
+
+
  
 
 
