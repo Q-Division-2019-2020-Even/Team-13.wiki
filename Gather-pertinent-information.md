@@ -14,10 +14,7 @@ Winding machines are classified based on the materials they are winding, some ma
 2. Film winding machine
 3. Rope winding machine
 4. Paper winding machine
-5. Foil winding machine
-6. Roll slitting machines
-7. spool winding machine
-8. cop winding machine
+5. spool winding machine
 On the basis of working the winders are classified as follows 
 1. Shaft or shaft-less winding machine
 2. Cantilevered turret winding machine
