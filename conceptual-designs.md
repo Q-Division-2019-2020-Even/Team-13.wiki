@@ -12,7 +12,7 @@ Design a semi-automatic thread weaving machine which performs the work accuratel
 ![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%201.jpg)
 
 ### design 2
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%202.jpg)
 
  
 
