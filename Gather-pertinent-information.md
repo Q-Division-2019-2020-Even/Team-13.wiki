@@ -51,8 +51,8 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |1|instructables.com|
 |2|mechatronics.com|
 |3|engineersgarage.com|
-|4|forums.adafruit.com|
-|5|forum.arduino.cc|
+|4|https://www.youtube.com/watch?v=FovKKOP4ps4|
+|5|https://www.youtube.com/watch?v=pLotAKkUkww|
 |6|youtube|
 |7|https://www.youtube.com/watch?v=FovKKOP4ps4|
 |8|https://www.ijraset.com/fileserve.php?FID=6581|
