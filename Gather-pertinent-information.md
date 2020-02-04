@@ -49,7 +49,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |SL.NO|REFERENCES|
 |--|--|
 |1|instructables.com|
-|2|mechatronics.com|
+|2|https://www.open-electronics.org/diy-an-arduino-powered-motor-winding-machine/|
 |3|engineersgarage.com|
 |4|https://www.youtube.com/watch?v=FovKKOP4ps4|
 |5|https://www.youtube.com/watch?v=pLotAKkUkww|
