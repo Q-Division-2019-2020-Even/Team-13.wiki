@@ -9,6 +9,7 @@ Design a semi-automatic thread weaving machine which performs the work accuratel
 
 ## DESIGNS:
 ### design 1
+![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%201.jpg)
 
 
  
