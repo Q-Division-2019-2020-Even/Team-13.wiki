@@ -28,7 +28,7 @@ TEAM MEMBERS:
 |6|use of standard parts|
 |7|cost|
 
-design a semiautomatic thin copper winding machine which is portable, reliable, user friendly,less weighted,which is safe, cost effective and by using of standard parts.
+design a semiautomatic thin copper winding machine which is portable, semiautomatic, user friendly,less weighted,which is safe, cost effective and by using of standard parts.
 
 ## CONSTRAINTS
 
@@ -36,10 +36,10 @@ design a semiautomatic thin copper winding machine which is portable, reliable, 
 |--|--|
 |1|FITS EASILY IN 4*5 FEET AREA|
 |2|Cost<4000|
-|3|Work continous for 45 minutes|
+|3|Work continuous for 45 minutes|
 |4|1 meter of thread/minute|
 
-design a semiautomatic thin copper winding machine which is portable, reliable, user friendly,less weighted,safe, cost effective and  by using standard parts,
+design a semiautomatic thin copper winding machine which is portable, user friendly,less weighted,safe, cost effective and  by using standard parts,
 the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
 
 ## FUNCTIONS
