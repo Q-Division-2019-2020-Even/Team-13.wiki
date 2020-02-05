@@ -54,6 +54,8 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 
 # References helpful
 
+### WEB REFERENCES
+
 |SL.NO|REFERENCES|
 |--|--|
 |1|instructables.com|
@@ -64,6 +66,9 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |6|youtube|
 |7|https://www.youtube.com/watch?v=FovKKOP4ps4|
 |8|https://www.ijraset.com/fileserve.php?FID=6581|
+
+### BOOKS REFERED
+
 
 [1] Bindu B, Hemasuganya K, Srilekha V, " Design of
 Automated Coil Winding Machine" International Journal
