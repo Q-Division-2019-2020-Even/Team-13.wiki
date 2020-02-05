@@ -3,7 +3,7 @@ TEAM MEMBERS:
 1)SEJAL
 2)ROHAN
 3)RAGHAVENDRA
-4)SWETHA
+4)SHWETHA
 
 |SL.NO|	Question|Answer|Objective/Functions/Constraints|
 |--|--|--|--|
