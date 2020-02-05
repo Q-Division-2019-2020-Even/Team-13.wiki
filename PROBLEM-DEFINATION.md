@@ -5,6 +5,12 @@ TEAM MEMBERS:
 3)RAGHAVENDRA
 4)SHWETHA
 
+### Need statement 
+
+Wire winded coils are used in motors,solenoids,inductors and many other electrical equipments. Today,coil windings are no more preferred by labors. Industrial machines are much efficient and fst in doing this job. An industry which manufactures such machines is interested in making ready a small scale demo machine. 
+
+### Question and answers
+
 |SL.NO|	Question|Answer|Objective/Functions/Constraints|
 |--|--|--|--|
 |1|Should the machine be automatic or manual?|semiautomatic|Objective|
