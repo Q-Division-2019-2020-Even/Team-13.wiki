@@ -12,13 +12,14 @@ Design a semi-automatic copper thin winding machine which performs the work accu
 ![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%201.jpg)
 
 ### design 2
-![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%202.jpg)
+![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%203.jpg)
 
 ### design 3
-![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%203.jpg)
+![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%202.jpg)
 
 ### design 4
 ![](https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/design%204.jpg)
+
 
  
 
