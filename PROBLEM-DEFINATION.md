@@ -17,14 +17,14 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 
 |SL.NO|	Question|Answer|Objective/Functions/Constraints|
 |--|--|--|--|
-|1|Should the machine be automatic or manual?|semiautomatic|Objective|
+|1|Should the machine be automatic or manual?|Semiautomatic|Objective|
 |2|Machine should be fixed or portable|Portable|Objective|
 |3|Weight of the machine|light weight|Objective|
 |4|What should be the size of machine|Dimensions: 4*5 sq.feet|Constraints|
 |5|Should the machine be user friendly|Yes|Objective|
 |6|How much machine can cost|Try to make it within Rs.4000|Constraints|
 |7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
-|8|length of the thread needed to be wound per minute|1 mtr|constraint|
+|8|length of the thread needed to be wound per minute|1 mtr|Constraint|
 
 ## OBJECTIVES
 
@@ -49,7 +49,7 @@ Design a semiautomatic thin copper winding machine which is portable, semiautoma
 |3|Work continuous for 45 minutes|
 |4|1 meter of wire/minute|
 
-design a semiautomatic thin copper winding machine which is portable, user friendly,less weighted,safe, cost effective and  by using standard parts,
+Design a semiautomatic thin copper winding machine which is portable, user friendly,less weighted,safe, cost effective and  by using standard parts,
 the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one metre thread per minute
 
 ## FUNCTIONS
