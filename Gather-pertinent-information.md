@@ -1,5 +1,6 @@
 # Gather pertinent information
-What is Winding machine?:
+What is Winding machine ?
+
 A winding machine is a machine for wrapping string,cord, thread, yarn, rope, copper wire, ribbon, tape, etc. onto a spool, bobbin, reel, etc.
 
 ![winding](https://i.ytimg.com/vi/DXk5pb_VRA0/maxresdefault.jpg)
