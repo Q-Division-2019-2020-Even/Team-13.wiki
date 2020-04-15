@@ -32,12 +32,15 @@ Automatic splice initiation
 The benefits of automatic splicing add up to significantly increased productivity, greater quality control and reduced waste. It consists of a tail grabber and automatic diameter calculated splice initiation technique. The precision shear wheel and anvil mechanism guarantees a clean cut and no overlap. The splicing technique is divided into two major categories based on the type of joint, they are, Butt splicing where adhesives are used and Lap splicing:lap joint by means of applying heat and pressing it.
 Web break detection
 Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:
-##### 
+
 1.Fiber optic IR measurement sensors.
+
 2.Contact optic sensors.
+
 3.Non-contact optic sensors.
+
 4.Diameter roll Build rate calculation break detector or drum wrap detection.
-####
+
 An optical sensor is placed above or under the web to be controlled. Standard sensors are not affected by dirt, steam or temperatures up to 160 degrees Celsius. Optical sensors work by sending a beam of light at the web, and seeing if the light is reflected or not.
 Actuated knife cut-off
 It consists of a knife blade which is used to cut the web when the maximum roll diameter is reached. The knife blade is actuated either by means of pneumatic or electrical actuators.
