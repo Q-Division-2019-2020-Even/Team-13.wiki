@@ -31,14 +31,14 @@ Wire winded coils are used in motors,solenoids,inductors and many other electric
 |SL.NO|OBJECTIVES|
 |--|--|
 |1| Semiautomatic THIN COPPER WINDING machine|
-|2|user friendly|
-|3|portable|
-|4|light weighted|
-|5|safety|
-|6|use of standard parts|
-|7|cost|
+|2|User friendly|
+|3|Portable|
+|4|Light weighted|
+|5|Safety|
+|6|Use of standard parts|
+|7|Cost|
 
-design a semiautomatic thin copper winding machine which is portable, semiautomatic, user friendly,less weighted,which is safe, cost effective and by using of standard parts.
+Design a semiautomatic thin copper winding machine which is portable, semiautomatic, user friendly,less weighted,which is safe, cost effective and by using of standard parts.
 
 ## CONSTRAINTS
 
@@ -56,11 +56,11 @@ the machine should be spaced in four to five feet area, at cost lesser than 4000
 
 |SL.NO|FUNCTIONS|
 |--|--|
-|1|Wind the copper wire|
-|2|indicate that the process has been completed to the user.|
-|3|Hold the copper wire|
+|1|Wind the copper wire.|
+|2|Indicate that the process has been completed to the user.|
+|3|Hold the copper wire.|
 
-to design a automatic thin copper winding machine which is portable which is reliable ,cost effective, safe and using standard parts...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one meter thread per minute .....
+To design a automatic thin copper winding machine which is portable which is reliable ,cost effective, safe and using standard parts...the machine should be spaced in four to five feet area, at cost lesser than 4000 and should work continuously for 45 minutes and should be able to wind one meter thread per minute .....
 the machine must be able to wind the copper wire and indicate when the process has been completed to the user ....
 
 
