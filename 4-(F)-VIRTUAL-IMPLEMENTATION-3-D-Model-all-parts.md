@@ -1,1 +1,1 @@
-hi
+https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/3-D_Model_all_parts%5B1%5D.zip
