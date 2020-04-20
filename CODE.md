@@ -1,4 +1,4 @@
-https://github.com/Q-Division-2019-2020-Even/Team-13/blob/master/code%5B1%5D.docx
+
 
 // Include Libraries
 
@@ -73,9 +73,10 @@ long time0;
 
 // Setup the essentials for your circuit to work. It runs first every time your circuit is powered with electricity.
 
-void setup() 
 
+void setup() 
 {
+    
 
     // Setup Serial which is useful for debugging
     // Use the Serial Monitor to view printed messages
@@ -93,6 +94,7 @@ void setup()
 }
 
 // Main logic of your circuit. It defines the interaction between the components you selected. After setup, it runs over and over again, in an eternal loop.
+
 void loop() 
 {
     
@@ -176,6 +178,7 @@ void loop()
 
 
 // Menu function for selecting the components to be tested
+
 // Follow serial monitor for instrcutions
 
 char menu()
